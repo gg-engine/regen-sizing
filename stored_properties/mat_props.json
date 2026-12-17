@@ -1,0 +1,31 @@
+{
+  "units": {
+    "temperature": "K",
+    "thermal_conductivity": "W/(m·K)",
+    "surface_roughness": "µm"
+  },
+  "materials": {
+    "C11000": {
+      "surface_roughness": 0.8,
+      "thermal_conductivity": [
+        { "temperature": 273.15, "conductivity": 402 },
+        { "temperature": 373.15, "conductivity": 395 },
+        { "temperature": 473.15, "conductivity": 388 },
+        { "temperature": 573.15, "conductivity": 382 },
+        { "temperature": 673.15, "conductivity": 375 },
+        { "temperature": 773.15, "conductivity": 368 }
+      ]
+    },
+    "C18150": {
+      "surface_roughness": 1.2,
+      "thermal_conductivity": [
+        { "temperature": 273.15, "conductivity": 322 },
+        { "temperature": 373.15, "conductivity": 335 },
+        { "temperature": 473.15, "conductivity": 341 },
+        { "temperature": 573.15, "conductivity": 344 },
+        { "temperature": 673.15, "conductivity": 343 },
+        { "temperature": 773.15, "conductivity": 341 }
+      ]
+    }
+  }
+}
